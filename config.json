@@ -1,0 +1,12 @@
+{
+  "cam1_index": 0,
+  "cam2_index": 1,
+  "model_cam1": "hing_trai_last.pt",
+  "model_cam2": "hing_phai.pt",
+  "com_port": "COM3",
+  "arduino_port": "",
+  "pin_ok": 4,
+  "pin_ng": 2,
+  "conf_thresh": 0.4,
+  "auto_reconnect": true
+}

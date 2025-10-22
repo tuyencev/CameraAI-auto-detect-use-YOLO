@@ -1,0 +1,13 @@
+# --- YOLO & AI ---
+ultralytics==8.3.28
+
+# --- Camera & xử lý ảnh ---
+opencv-python==4.10.0.84
+pillow==10.3.0
+
+# --- Giao tiếp phần cứng ---
+pyserial==3.5
+pyfirmata==1.1.0
+
+# --- Giao diện ---
+tk
